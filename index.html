@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SplitIt</title>
+    <style>
+        *{box-sizing:border-box;margin:0;font:15px sans-serif;color:#dde}
+        body{background:#0a0b1e;padding:16px;max-width:900px;margin:auto}
+        section{background:#0e1030;border:1px solid #fff2;border-radius:24px;padding:20px;margin:0 0 16px}
+        .hero{background:linear-gradient(#0008,#000b),url(image.avif) center/cover}
+        .g{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+        h1{font:700 44px sans-serif}
+        b{font:inherit;background:linear-gradient(90deg,#68f,#f6c);-webkit-background-clip:text;color:#0000}
+        input,select,button{background:#252848;border:1px solid #fff2;border-radius:12px;padding:12px;width:100%;margin:4px 0}
+        .p{background:linear-gradient(90deg,#68f,#a6f)}
+        .e{border:1px dashed #fff3;border-radius:12px;padding:20px;text-align:center}
+    </style>
+</head>
+
+<body>
+    <section class="g hero">
+        <div>
+            <p>🍽️ Smart expense sharing</p>
+            <h1>Split <b>Every Bill</b> Easily</h1>
+            <p>Add people, record expenses, and see who owes whom.</p>
+            <div class="g">
+                <button class="p">➕ Add expense</button>
+                <button>📊 View balances</button>
+            </div>
+        </div>
+        <div>
+            <button>₹0 Total spent</button>
+            <button>0 People</button>
+            <button>0 Expenses</button>
+        </div>
+    </section>
+
+    <div class="g">
+        <section>
+            <h3>👥 People</h3>
+            <div class="g" style="grid-template-columns:3fr 1fr">
+                <input placeholder="Enter a name">
+                <button class="p">Add</button>
+            </div>
+            <p class="e">Add people to begin.</p>
+        </section>
+        <section>
+            <h3>🧾 Add expense</h3>
+            <input placeholder="What was it for?">
+            <div class="g">
+                <input placeholder="Amount ₹">
+                <select><option>Food</option></select>
+                <select></select>
+                <select><option>Split equally</option></select>
+            </div>
+            <button class="p">Add expense</button>
+        </section>
+    </div>
+
+    <section>
+        <h3>📜 Expenses</h3>
+        <p class="e">No expenses yet. Add your first shared bill.</p>
+    </section>
+
+    <section class="g">
+        <div>
+            <h3>💰 Balances</h3>
+            <p class="e">No balances yet.</p>
+        </div>
+        <div>
+            <h3>🤝 Settle up</h3>
+            <p class="e">Everyone is settled.</p>
+        </div>
+    </section>
+
+    <p align="center">SplitIt • Expenses are saved in this browser</p>
+</body>
+</html>
